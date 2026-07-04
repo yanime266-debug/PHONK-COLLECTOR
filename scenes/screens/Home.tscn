@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://6igd7cqqe1ru"]
+
+[ext_resource type="Script" uid="uid://yu46vm1flx0r" path="res://scripts/screens/home.gd" id="1_xf528"]
+
+[node name="Home" type="Control" unique_id=359079386]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_xf528")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=891593446]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1086240647]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="EquippedPanel" type="PanelContainer" parent="ScrollContainer/VBoxContainer" unique_id=699476733]
+layout_mode = 2
+
+[node name="EquippedContent" type="HBoxContainer" parent="ScrollContainer/VBoxContainer/EquippedPanel" unique_id=239683825]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PhonkEmoji" type="TextureRect" parent="ScrollContainer/VBoxContainer/EquippedPanel/EquippedContent" unique_id=2006274288]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="PhonkInfo" type="VBoxContainer" parent="ScrollContainer/VBoxContainer/EquippedPanel/EquippedContent" unique_id=2010213180]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PhonkName" type="Label" parent="ScrollContainer/VBoxContainer/EquippedPanel/EquippedContent/PhonkInfo" unique_id=1319735740]
+layout_mode = 2
+text = "Aucune Phonk équipée"
+
+[node name="PhonkRarity" type="Label" parent="ScrollContainer/VBoxContainer/EquippedPanel/EquippedContent/PhonkInfo" unique_id=1086523901]
+layout_mode = 2
+text = "—"
+
+[node name="PhonkIncome" type="Label" parent="ScrollContainer/VBoxContainer/EquippedPanel/EquippedContent/PhonkInfo" unique_id=326498000]
+layout_mode = 2
+text = "``"
+
+[node name="PlayBtn" type="Button" parent="ScrollContainer/VBoxContainer/EquippedPanel/EquippedContent" unique_id=1574169403]
+layout_mode = 2
+text = "▶"
+
+[node name="StatsGrid" type="GridContainer" parent="ScrollContainer/VBoxContainer" unique_id=1253785967]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 2
+
+[node name="StatCollected" type="PanelContainer" parent="ScrollContainer/VBoxContainer/StatsGrid" unique_id=230009789]
+layout_mode = 2
+
+[node name="StatCollectedContent" type="VBoxContainer" parent="ScrollContainer/VBoxContainer/StatsGrid/StatCollected" unique_id=1592497122]
+layout_mode = 2
+
+[node name="StatCollectedLabel" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatCollected/StatCollectedContent" unique_id=909524319]
+layout_mode = 2
+text = "COLLECTION"
+
+[node name="StatCollectedValue" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatCollected/StatCollectedContent" unique_id=52847849]
+layout_mode = 2
+text = "0/25"
+
+[node name="StatCrystals" type="PanelContainer" parent="ScrollContainer/VBoxContainer/StatsGrid" unique_id=2027570155]
+layout_mode = 2
+
+[node name="StatCrystalsContent" type="VBoxContainer" parent="ScrollContainer/VBoxContainer/StatsGrid/StatCrystals" unique_id=2017168611]
+layout_mode = 2
+
+[node name="StatCrystalsLabel" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatCrystals/StatCrystalsContent" unique_id=501076308]
+layout_mode = 2
+text = "CRISTAUX"
+
+[node name="StatCrystalsValue" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatCrystals/StatCrystalsContent" unique_id=948911366]
+layout_mode = 2
+text = "5"
+
+[node name="StatLevel" type="PanelContainer" parent="ScrollContainer/VBoxContainer/StatsGrid" unique_id=1630784075]
+layout_mode = 2
+
+[node name="StatLevelContent" type="VBoxContainer" parent="ScrollContainer/VBoxContainer/StatsGrid/StatLevel" unique_id=1005882174]
+layout_mode = 2
+
+[node name="StatLevelLabel" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatLevel/StatLevelContent" unique_id=207703416]
+layout_mode = 2
+text = "NIVEAU"
+
+[node name="StatLevelValue" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatLevel/StatLevelContent" unique_id=1723664352]
+layout_mode = 2
+text = "1"
+
+[node name="StatIncome" type="PanelContainer" parent="ScrollContainer/VBoxContainer/StatsGrid" unique_id=1305484730]
+layout_mode = 2
+
+[node name="StatIncomeContent" type="VBoxContainer" parent="ScrollContainer/VBoxContainer/StatsGrid/StatIncome" unique_id=49019562]
+layout_mode = 2
+
+[node name="StatIncomeLabel" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatIncome/StatIncomeContent" unique_id=1153748193]
+layout_mode = 2
+text = "REVENU/SEC"
+
+[node name="StatIncomeValue" type="Label" parent="ScrollContainer/VBoxContainer/StatsGrid/StatIncome/StatIncomeContent" unique_id=853239156]
+layout_mode = 2
+text = "0"
+
+[node name="IncomePanel" type="PanelContainer" parent="ScrollContainer/VBoxContainer" unique_id=2141830184]
+layout_mode = 2
+
+[node name="IncomeContent" type="VBoxContainer" parent="ScrollContainer/VBoxContainer/IncomePanel" unique_id=264113579]
+layout_mode = 2
+
+[node name="IncomeTitle" type="Label" parent="ScrollContainer/VBoxContainer/IncomePanel/IncomeContent" unique_id=2139446839]
+layout_mode = 2
+text = "ARGENT ACCUMULÉ"
+
+[node name="IncomeAmount" type="Label" parent="ScrollContainer/VBoxContainer/IncomePanel/IncomeContent" unique_id=1569147512]
+layout_mode = 2
+text = "0 💰"
+
+[node name="IncomeRate" type="Label" parent="ScrollContainer/VBoxContainer/IncomePanel/IncomeContent" unique_id=1525249605]
+layout_mode = 2
+text = "Obtiens des Phonks pour générer des revenus"
+
+[node name="CollectBtn" type="Button" parent="ScrollContainer/VBoxContainer" unique_id=1664007466]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Collecter les revenus"

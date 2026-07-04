@@ -1,0 +1,38 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="phonk_collector"
+run/main_scene="uid://c5ev3hu55hjfx"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*uid://b50qk3blt2gub"
+PlayerData="*uid://cri1xxb2vmj2a"
+AudioManager="*uid://d3y2gyv5t2it8"
+PassManager="*uid://dewo8ffc0cmvi"
+ShopManager="*uid://b34o3ibvv0res"
+
+[display]
+
+window/size/viewport_width=480
+window/size/viewport_height=854
+window/stretch/mode="canvas_items"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

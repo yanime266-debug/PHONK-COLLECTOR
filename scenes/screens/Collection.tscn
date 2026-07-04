@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://d3lhspu282eut"]
+
+[ext_resource type="Script" uid="uid://cu20dcfgchaya" path="res://scripts/screens/collection.gd" id="1_bc52u"]
+
+[node name="Collection" type="Control" unique_id=1411361449]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_bc52u")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1141241027]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer" unique_id=839621609]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer/MarginContainer" unique_id=651480617]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="ProgressHeader" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=1432748410]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CollectionTitle" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/ProgressHeader" unique_id=1268514936]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "COLLECTION 0/25"
+
+[node name="CollectionPct" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/ProgressHeader" unique_id=185006932]
+layout_mode = 2
+text = "0%"
+horizontal_alignment = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=1762049530]
+layout_mode = 2
+size_flags_vertical = 3
+show_percentage = false
+
+[node name="PhonkGrid" type="GridContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=1123481170]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 4

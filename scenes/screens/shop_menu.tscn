@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://4i2no56uk6ab"]
+
+[ext_resource type="Script" uid="uid://cxiafkkkqde2h" path="res://scripts/screens/shop_menu.gd" id="1_nv81b"]
+
+[node name="ShopMenu" type="Control" unique_id=2020958276]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_nv81b")
+
+[node name="MainLayout" type="VBoxContainer" parent="." unique_id=150243939]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 376.0
+offset_bottom = 93.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="ShopHeader" type="PanelContainer" parent="MainLayout" unique_id=830787725]
+layout_mode = 2
+
+[node name="HeaderContent" type="VBoxContainer" parent="MainLayout/ShopHeader" unique_id=1934846408]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ShopTitle" type="Label" parent="MainLayout/ShopHeader/HeaderContent" unique_id=157925887]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "🛍️ BOUTIQUE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WalletRow" type="HBoxContainer" parent="MainLayout/ShopHeader/HeaderContent" unique_id=88545921]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="MoneyIcon" type="Label" parent="MainLayout/ShopHeader/HeaderContent/WalletRow" unique_id=2374160]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "💰"
+
+[node name="MoneyLabel" type="Label" parent="MainLayout/ShopHeader/HeaderContent/WalletRow" unique_id=2120246158]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "0"
+
+[node name="AuraIcon" type="Label" parent="MainLayout/ShopHeader/HeaderContent/WalletRow" unique_id=2143829503]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "✦"
+
+[node name="AuraLabel" type="Label" parent="MainLayout/ShopHeader/HeaderContent/WalletRow" unique_id=2027219346]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "0"
+
+[node name="PointsIcon" type="Label" parent="MainLayout/ShopHeader/HeaderContent/WalletRow" unique_id=262430671]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "⭐"
+
+[node name="PointsLabel" type="Label" parent="MainLayout/ShopHeader/HeaderContent/WalletRow" unique_id=79690785]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "0"
+
+[node name="TabsRow" type="HBoxContainer" parent="MainLayout" unique_id=402179520]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 2
+
+[node name="TabCrystals" type="Button" parent="MainLayout/TabsRow" unique_id=1782336290]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 10
+text = "💠 Cristaux"
+
+[node name="TabPacks" type="Button" parent="MainLayout/TabsRow" unique_id=1308357801]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 10
+text = "🎁 Packs"
+
+[node name="TabBoosters" type="Button" parent="MainLayout/TabsRow" unique_id=823856765]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 10
+text = "⚡ Boost"
+
+[node name="TabDaily" type="Button" parent="MainLayout/TabsRow" unique_id=339119421]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 10
+text = "🔥 Offres"
+
+[node name="BoosterBanner" type="PanelContainer" parent="MainLayout" unique_id=1459866701]
+visible = false
+layout_mode = 2
+
+[node name="BoosterLabel" type="Label" parent="MainLayout/BoosterBanner" unique_id=714473284]
+layout_mode = 2
+text = "⚡ Booster x2 actif !"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MainLayout" unique_id=1754444101]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MainLayout/ScrollContainer" unique_id=479665101]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="ItemsGrid" type="GridContainer" parent="MainLayout/ScrollContainer/MarginContainer" unique_id=1681849283]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 2

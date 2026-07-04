@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://36ld1ybs7t8o"]
+
+[ext_resource type="Script" uid="uid://de4uv8uf6xs1w" path="res://scripts/screens/phonk_detail.gd" id="1_0is73"]
+
+[node name="PhonkDetail" type="Control" unique_id=1941794449]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0is73")
+
+[node name="BackgroundDim" type="ColorRect" parent="." unique_id=836904492]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.70000005)
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=855592002]
+custom_minimum_size = Vector2(300, 400)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Content" type="VBoxContainer" parent="Panel" unique_id=1911314905]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PhonkEmoji" type="TextureRect" parent="Panel/Content" unique_id=1981670563]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="PhonkName" type="Label" parent="Panel/Content" unique_id=600994920]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Nom"
+horizontal_alignment = 1
+
+[node name="PhonkRarity" type="Label" parent="Panel/Content" unique_id=866687758]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Rareté"
+horizontal_alignment = 1
+
+[node name="StatsGrid" type="GridContainer" parent="Panel/Content" unique_id=654834086]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 2
+
+[node name="LevelLabel" type="Label" parent="Panel/Content/StatsGrid" unique_id=1677848897]
+layout_mode = 2
+text = "NIVEAU"
+
+[node name="LevelValue" type="Label" parent="Panel/Content/StatsGrid" unique_id=1870455390]
+layout_mode = 2
+text = "1"
+
+[node name="IncomeLabel" type="Label" parent="Panel/Content/StatsGrid" unique_id=1210317539]
+layout_mode = 2
+text = "REVENU/S"
+
+[node name="IncomeValue" type="Label" parent="Panel/Content/StatsGrid" unique_id=1964951642]
+layout_mode = 2
+text = "0"
+
+[node name="CountLabel" type="Label" parent="Panel/Content/StatsGrid" unique_id=210878492]
+layout_mode = 2
+text = "POSSÉDÉES"
+
+[node name="CountValue" type="Label" parent="Panel/Content/StatsGrid" unique_id=553778480]
+layout_mode = 2
+text = "1"
+
+[node name="ProgressLabel" type="Label" parent="Panel/Content" unique_id=59471143]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "4 doublons pour niveau 2"
+horizontal_alignment = 1
+
+[node name="UpgradeBtn" type="Button" parent="Panel/Content" unique_id=882034374]
+layout_mode = 2
+size_flags_vertical = 3
+text = "AMÉLIORER (4 doublons)"
+
+[node name="MaxLabel" type="Label" parent="Panel/Content" unique_id=40182244]
+visible = false
+layout_mode = 2
+text = "NIVEAU MAX ATTEINT ✦"
+horizontal_alignment = 1
+
+[node name="EquipBtn" type="Button" parent="Panel/Content" unique_id=886014368]
+layout_mode = 2
+size_flags_vertical = 3
+text = "🎵 Équiper comme principale"
+
+[node name="CloseBtn" type="Button" parent="Panel/Content" unique_id=936744611]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Fermer"

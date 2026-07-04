@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bxe7itacqcy8p"]
+
+[sub_resource type="GDScript" id="GDScript_bqwro"]
+script/source = "extends Control
+
+const ShopItemScene = preload(\"res://scenes/components/shop_item.tscn\")
+
+@onready var shop_grid = $ScrollContainer/MarginContainer/VBoxContainer/ShopGrid
+
+func _ready() -> void:
+	_build_shop()
+
+func _build_shop() -> void:
+	for child in shop_grid.get_children():
+		child.queue_free()
+
+	for crystal in GameData.CRYSTALS:
+		var item = ShopItemScene.instantiate()
+		shop_grid.add_child(item)
+		item.setup(crystal)
+		item.buy_requested.connect(_on_buy_requested)
+
+func _on_buy_requested(crystal_id: String) -> void:
+	# Affiche un feedback visuel simple
+	_show_toast(\"Cristal acheté !\")
+	# Reconstruit la boutique pour mettre à jour les boutons
+	_build_shop()
+
+func _show_toast(message: String) -> void:
+	# Toast simple en haut de l'écran
+	var label = Label.new()
+	label.text = message
+	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	label.position = Vector2(140, 80)
+	add_child(label)
+	# Supprime après 2 secondes
+	await get_tree().create_timer(2.0).timeout
+	label.queue_free()
+"
+
+[node name="Shop" type="Control" unique_id=2018222947]
+layout_mode = 3
+anchors_preset = 0
+script = SubResource("GDScript_bqwro")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1592473409]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer" unique_id=1151243129]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer/MarginContainer" unique_id=1316584729]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=347300012]
+layout_mode = 2
+text = "BOUTIQUE"
+
+[node name="ShopGrid" type="GridContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=1280588829]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2

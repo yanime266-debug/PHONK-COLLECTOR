@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b16fnpgafobbp"
+path="res://.godot/imported/0609 (3)(2).ogg-a4b574502a1369dedc0ab793a07e560f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/phonks/0609 (3)(2).ogg"
+dest_files=["res://.godot/imported/0609 (3)(2).ogg-a4b574502a1369dedc0ab793a07e560f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

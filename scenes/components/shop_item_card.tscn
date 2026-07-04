@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://y2orhyenk86c"]
+
+[ext_resource type="Script" uid="uid://crdr6wwl5ogdm" path="res://scripts/components/shop_item_card.gd" id="1_y1c7h"]
+
+[node name="ShopItemCard" type="PanelContainer" unique_id=787168325]
+script = ExtResource("1_y1c7h")
+
+[node name="CardContent" type="VBoxContainer" parent="." unique_id=2043737851]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TopRow" type="HBoxContainer" parent="CardContent" unique_id=812319773]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemEmoji" type="Label" parent="CardContent/TopRow" unique_id=2015899586]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 36
+text = "💠"
+
+[node name="RarityLabel" type="Label" parent="CardContent/TopRow" unique_id=1587730671]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Common"
+horizontal_alignment = 2
+
+[node name="ItemName" type="Label" parent="CardContent" unique_id=1544852753]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Nom"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ItemDesc" type="Label" parent="CardContent" unique_id=596426587]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Description"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DiscountLabel" type="Label" parent="CardContent" unique_id=726281561]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "-20%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyBtn" type="Button" parent="CardContent" unique_id=384053375]
+layout_mode = 2
+size_flags_vertical = 3
+text = "💰 Acheter"

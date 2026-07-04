@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://13lq5matbgtc"]
+
+[ext_resource type="Script" uid="uid://mo11qemfqmiu" path="res://scripts/components/phonk_card.gd" id="1_x67ut"]
+
+[node name="PhonkCard" type="PanelContainer" unique_id=1559125752]
+custom_minimum_size = Vector2(100, 120)
+script = ExtResource("1_x67ut")
+
+[node name="CardContent" type="VBoxContainer" parent="." unique_id=311437689]
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="PhonkEmoji" type="TextureRect" parent="CardContent" unique_id=1126193613]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="PhonkName" type="Label" parent="CardContent" unique_id=1512061229]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Nom"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PhonkRarity" type="Label" parent="CardContent" unique_id=1551808752]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Common"
+horizontal_alignment = 1
+
+[node name="PhonkLevel" type="Label" parent="CardContent" unique_id=78686662]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Lv.1"
+horizontal_alignment = 1

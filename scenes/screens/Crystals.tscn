@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cwpx35t7hutuj"]
+
+[ext_resource type="Script" uid="uid://d1ngj0xtst5au" path="res://scripts/screens/crystals.gd" id="1_bv8g4"]
+
+[node name="Crystals" type="Control" unique_id=1704703439]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_bv8g4")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=829286259]
+custom_minimum_size = Vector2(0, 784)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1008070387]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1279711897]
+layout_mode = 2
+text = "MES CRISTAUX"
+
+[node name="InventoryTitle" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1658540632]
+layout_mode = 2
+text = "Inventaire"
+
+[node name="InventoryGrid" type="GridContainer" parent="ScrollContainer/VBoxContainer" unique_id=185357034]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 3
+
+[node name="EmptyLabel" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=753058119]
+layout_mode = 2
+text = "Aucun cristal en stock — va à la boutique !"

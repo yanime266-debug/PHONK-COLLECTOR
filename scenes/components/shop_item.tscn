@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://db8ve8oppj8g3"]
+
+[ext_resource type="Script" uid="uid://dyqacalijrf4s" path="res://scripts/components/shop_item.gd" id="1_sakks"]
+
+[node name="ShopItem" type="PanelContainer" unique_id=339672906]
+script = ExtResource("1_sakks")
+
+[node name="ItemContent" type="VBoxContainer" parent="." unique_id=897310026]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="ItemEmoji" type="Label" parent="ItemContent" unique_id=1922113200]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "💠"
+horizontal_alignment = 1
+
+[node name="ItemName" type="Label" parent="ItemContent" unique_id=1989655409]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Basic Crystal"
+horizontal_alignment = 1
+
+[node name="ItemDesc" type="Label" parent="ItemContent" unique_id=1858044885]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Common → Epic"
+horizontal_alignment = 1
+
+[node name="BuyBtn" type="Button" parent="ItemContent" unique_id=973845036]
+layout_mode = 2
+size_flags_vertical = 3
+text = "💰 50"

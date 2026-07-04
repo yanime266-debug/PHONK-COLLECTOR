@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://chs0g56eqcavo"]
+
+[ext_resource type="Script" uid="uid://d1hfsaexno33t" path="res://scripts/screens/crystal_card.gd" id="1_jjaa6"]
+
+[node name="CrystalCard" type="PanelContainer" unique_id=1100163162]
+script = ExtResource("1_jjaa6")
+
+[node name="CardContent" type="VBoxContainer" parent="." unique_id=1222293065]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="EmojiLabel" type="Label" parent="CardContent" unique_id=26982323]
+layout_mode = 2
+text = "💠"
+horizontal_alignment = 1
+
+[node name="NameLabel" type="Label" parent="CardContent" unique_id=1955365677]
+layout_mode = 2
+text = "Basic"
+horizontal_alignment = 1
+
+[node name="CountLabel" type="Label" parent="CardContent" unique_id=1937550423]
+layout_mode = 2
+text = "x1"
+horizontal_alignment = 1
+
+[node name="OpenBtn" type="Button" parent="CardContent" unique_id=1699152023]
+layout_mode = 2
+size_flags_vertical = 3
+text = "OUVRIR"

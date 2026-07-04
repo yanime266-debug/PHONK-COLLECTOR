@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://cjpot5nwgfv00"]
+
+[ext_resource type="Script" uid="uid://bxf6hec4q1jv3" path="res://scripts/screens/profile.gd" id="1_rrivj"]
+
+[node name="Profile" type="Control" unique_id=1904584236]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_rrivj")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1695334602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer" unique_id=863086857]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer/MarginContainer" unique_id=1695804969]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="AvatarPanel" type="PanelContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=786344564]
+layout_mode = 2
+
+[node name="AvatarContent" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/AvatarPanel" unique_id=1352485765]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="AvatarEmoji" type="TextureRect" parent="ScrollContainer/MarginContainer/VBoxContainer/AvatarPanel/AvatarContent" unique_id=523700900]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="PlayerInfo" type="VBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/AvatarPanel/AvatarContent" unique_id=1453498054]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="PlayerName" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/AvatarPanel/AvatarContent/PlayerInfo" unique_id=302622717]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Joueur"
+
+[node name="PlayerLevel" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/AvatarPanel/AvatarContent/PlayerInfo" unique_id=1854022423]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Niveau 1"
+
+[node name="EditNameBtn" type="Button" parent="ScrollContainer/MarginContainer/VBoxContainer/AvatarPanel/AvatarContent/PlayerInfo" unique_id=922706858]
+layout_mode = 2
+size_flags_vertical = 3
+text = "✏️ Modifier le pseudo"
+
+[node name="FavoritePanel" type="PanelContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=1575234893]
+layout_mode = 2
+
+[node name="FavoriteContent" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/FavoritePanel" unique_id=628603273]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="FavoriteEmoji" type="TextureRect" parent="ScrollContainer/MarginContainer/VBoxContainer/FavoritePanel/FavoriteContent" unique_id=1259671492]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="FavoriteInfo" type="VBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/FavoritePanel/FavoriteContent" unique_id=846155022]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="FavoriteTitle" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/FavoritePanel/FavoriteContent/FavoriteInfo" unique_id=509664925]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "PHONK ÉQUIPÉE"
+
+[node name="FavoriteName" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/FavoritePanel/FavoriteContent/FavoriteInfo" unique_id=1681192766]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Aucune"
+
+[node name="FavoriteRarity" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/FavoritePanel/FavoriteContent/FavoriteInfo" unique_id=1798533921]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "—"
+
+[node name="PassPanel" type="PanelContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=1759643989]
+layout_mode = 2
+
+[node name="PassContent" type="VBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/PassPanel" unique_id=669779292]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PassTitle" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/PassPanel/PassContent" unique_id=1815182824]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "PASS AURA"
+
+[node name="PassLevel" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/PassPanel/PassContent" unique_id=2083436159]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Niveau 0 / 50"
+
+[node name="PassBar" type="ProgressBar" parent="ScrollContainer/MarginContainer/VBoxContainer/PassPanel/PassContent" unique_id=1151228790]
+layout_mode = 2
+size_flags_vertical = 3
+show_percentage = false
+
+[node name="PassXP" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/PassPanel/PassContent" unique_id=335787136]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "0 / 100 XP"
+
+[node name="StatsPanel" type="PanelContainer" parent="ScrollContainer/MarginContainer/VBoxContainer" unique_id=2121206]
+layout_mode = 2
+
+[node name="StatsContent" type="VBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel" unique_id=1680497043]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatsTitle" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent" unique_id=333273993]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "STATISTIQUES"
+
+[node name="StatRow1" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent" unique_id=2015770866]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatLabel1" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow1" unique_id=731013113]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Collection"
+
+[node name="StatValue1" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow1" unique_id=922175234]
+layout_mode = 2
+text = "0/25"
+horizontal_alignment = 2
+
+[node name="StatRow2" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent" unique_id=1439432886]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatLabel2" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow2" unique_id=1477704331]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Argent total gagné"
+
+[node name="StatValue2" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow2" unique_id=198342452]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="StatRow3" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent" unique_id=82483255]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatLabel3" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow3" unique_id=2091096562]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = " Cristaux ouverts"
+
+[node name="StatValue3" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow3" unique_id=481603297]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="StatRow4" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent" unique_id=662395428]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatLabel4" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow4" unique_id=1320428063]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Phonks obtenues"
+
+[node name="StatValue4" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow4" unique_id=448676302]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="StatRow5" type="HBoxContainer" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent" unique_id=1599883718]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatLabel5" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow5" unique_id=378423483]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Niveau max atteint"
+
+[node name="StatValue5" type="Label" parent="ScrollContainer/MarginContainer/VBoxContainer/StatsPanel/StatsContent/StatRow5" unique_id=1935080536]
+layout_mode = 2
+text = "—"
+horizontal_alignment = 2

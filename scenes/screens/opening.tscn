@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://c2j76duyghstg"]
+
+[ext_resource type="Script" uid="uid://crlberqcwcwrx" path="res://scripts/screens/opening.gd" id="1_n7a6d"]
+
+[node name="Opening" type="Control" unique_id=1957105989]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_n7a6d")
+
+[node name="BackgroundBlack" type="ColorRect" parent="." unique_id=1926714877]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12339523, 0.12139744, 0.18765783, 1)
+
+[node name="Background" type="ColorRect" parent="." unique_id=726222748]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.22091639, 0.22091639, 0.2716998, 1)
+
+[node name="CrystalPhase" type="Control" parent="." unique_id=1102046848]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CrystalEmoji" type="Label" parent="CrystalPhase" unique_id=90028999]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.0
+offset_top = -180.0
+offset_right = 66.0
+offset_bottom = -48.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 96
+text = "💠"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PressDotsContainer" type="HBoxContainer" parent="CrystalPhase" unique_id=2023350173]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -40.0
+offset_right = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Dot1" type="Panel" parent="CrystalPhase/PressDotsContainer" unique_id=1382318966]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+
+[node name="Dot2" type="Panel" parent="CrystalPhase/PressDotsContainer" unique_id=1109011483]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+
+[node name="Dot3" type="Panel" parent="CrystalPhase/PressDotsContainer" unique_id=1829721207]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+
+[node name="Dot4" type="Panel" parent="CrystalPhase/PressDotsContainer" unique_id=1023932948]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+
+[node name="Dot5" type="Panel" parent="CrystalPhase/PressDotsContainer" unique_id=2093210213]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+
+[node name="InstructionLabel" type="Label" parent="CrystalPhase" unique_id=123658901]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -105.0
+offset_top = 8.0
+offset_right = 116.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "APPUIE 5 FOIS POUR OUVRIR"
+horizontal_alignment = 1
+
+[node name="ResultPhase" type="Control" parent="." unique_id=1091144726]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResultPanel" type="PanelContainer" parent="ResultPhase" unique_id=448255755]
+custom_minimum_size = Vector2(280, 320)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -140.0
+offset_top = -160.0
+offset_right = 140.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResultContent" type="VBoxContainer" parent="ResultPhase/ResultPanel" unique_id=1117454037]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="ResultEmoji" type="TextureRect" parent="ResultPhase/ResultPanel/ResultContent" unique_id=1630599529]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="ResultName" type="Label" parent="ResultPhase/ResultPanel/ResultContent" unique_id=717107914]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Nom de la Phonk"
+horizontal_alignment = 1
+
+[node name="ResultRarity" type="Label" parent="ResultPhase/ResultPanel/ResultContent" unique_id=1307723522]
+layout_mode = 2
+text = "Rareté"
+horizontal_alignment = 1
+
+[node name="ResultOwned" type="Label" parent="ResultPhase/ResultPanel/ResultContent" unique_id=251750472]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Possédée : x1"
+horizontal_alignment = 1
+
+[node name="ContinueBtn" type="Button" parent="ResultPhase" unique_id=1017778966]
+custom_minimum_size = Vector2(150, 48)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = 180.0
+offset_right = 75.0
+offset_bottom = 228.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Continuer"
+
+[node name="FlashOverlay" type="ColorRect" parent="." unique_id=1094674686]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RarityAnnounce" type="Control" parent="." unique_id=1472166539]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RarityLabel" type="Label" parent="RarityAnnounce" unique_id=1535626335]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "LEGENDARY !!!"
+horizontal_alignment = 1
+vertical_alignment = 1
